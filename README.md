@@ -13,7 +13,7 @@ A Ruby on Rails app for managing your toy collection! 🛠️🧸 Easily create,
 
 ## 🛠️ Requirements
 
-- 💎 Ruby 4.0.9+
+- 💎 Ruby 4.0.10+
 - 🚂 Rails 7.1.x
 - 🗄️ SQLite3
 - 📦 Bundler
